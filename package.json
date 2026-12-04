@@ -1,5 +1,5 @@
 {
-  "name": "astra-dsh-messaging-wecom",
+  "name": "@astra-lab-group/astra-dsh-messaging-wecom",
   "version": "0.1.0",
   "type": "module",
   "main": "lib/index.js",
@@ -15,5 +15,9 @@
     "@types/node": "^24.0.0",
     "typescript": "~5.9.0",
     "vitest": "^3.0.0"
+  },
+  "dependencies": {},
+  "publishConfig": {
+    "access": "public"
   }
 }
